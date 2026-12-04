@@ -1,0 +1,8 @@
+# y, xstart, xend, rotation, color, label, va,  bed
+ .8,	.1,	.9,	0,	#272923, Hgussoneanum4, top, Hno58.bed
+ .5,	.1,	.45,	45,	#D07F47, Hmarinum2, bottom, Hma1.bed
+ .5,	.55,	.9,	-45,	#8B6C57, Hgussoneanum2, bottom, Hgu34.bed
+# edges
+e, 0, 1, Hno58.Hma1.anchors.simple
+e, 0, 2, Hno58.Hgu34.anchors.simple
+e, 1, 2, Hma1.Hgu34.anchors.simple
