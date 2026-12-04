@@ -1,0 +1,12 @@
+G4SubA	M2subgr1	M2subgr1
+G4SubA	M2subgr2	M2subgr2
+G4SubA	G2	G2
+G4SubA	M2subgr1	M2subgr2
+G4SubA	M2subgr2	G2
+G4SubA	M2subgr1	G2
+G4SubB	M2subgr1	M2subgr1
+G4SubB	M2subgr2	M2subgr2
+G4SubB	G2	G2
+G4SubB	M2subgr1	M2subgr2
+G4SubB	M2subgr2	G2
+G4SubB	M2subgr1	G2
