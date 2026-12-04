@@ -1,0 +1,9 @@
+M2_SB1.final	M2.1
+M2_SB12.final    M2.1
+M2_SB3.final     M2.2
+M2_SB22.final    M2.2
+G2_SB60.final    G2
+G2_SB62.final    G2
+G2_SB77.final    G2
+G2_SB82.final    G2
+
